@@ -1725,7 +1725,7 @@ const CLIPS={"A":{"frame":[700,886],"letters":{"A":{"cx":21.71,"cy":84.71,"h":15
 /* ============ state and storage ============ */
 /* Version 4 has its own storage name, so it never reads or overwrites round 1 data on the same iPad. */
 const KEY="aa-assess-v4-round2";
-const APP_VERSION="7.8";
+const APP_VERSION="7.9";
 $("#verShow").textContent=APP_VERSION;
 const SCHEMA=2;                         /* data layout version, so a future version knows how to read this data */
 /* Shared app key. Must match APP_KEY in the Apps Script. */
@@ -4464,7 +4464,7 @@ const PT={
     h1:n=>`About ${n}'s information`,
     info:n=>[`The app keeps ${n}'s first name, last initial and letter results.`,"Names are scrambled, so only our classroom can read them. Active Alphabet cannot.","Nothing is ever sold or used for ads."],
     h2:"Your permission for photos",
-    photo:n=>`The app can put ${n}'s face on the characters, so ${n} sees their own face in the animations. The photo is used only inside the app, for learning, and stays only on our classroom device. It is never sent to Active Alphabet, never shared or posted, and the app does not scan or recognize faces.`,
+    photo:n=>`The app can put ${n}'s face on the characters, so ${n} sees their own face in the animations. The photo is used only inside the app, for learning, and stays only on our classroom device. It is never sent to Active Alphabet, never shared or posted, and the app does not scan or recognize faces. <b>Your child's images will be siloed and unreachable from AI models.</b>`,
     moves:"Photos never move with your child. If your child moves to another classroom, the new teacher will ask you again.",
     ask:"Please check one box and return this letter.",
     c2:n=>`Yes, you may use ${n}'s photo in the app.`,c3:n=>`No, please do not use ${n}'s photo.`,
@@ -4475,7 +4475,7 @@ const PT={
     h1:n=>`Sobre la información de ${n}`,
     info:n=>[`La aplicación guarda el primer nombre de ${n}, la inicial de su apellido y sus resultados de letras.`,"Los nombres están codificados, así que solo nuestro salón puede leerlos. Active Alphabet no puede.","Nada se vende ni se usa para anuncios."],
     h2:"Su permiso para las fotos",
-    photo:n=>`La aplicación puede poner la cara de ${n} en los personajes, para que ${n} vea su propia cara en las animaciones. La foto se usa solamente dentro de la aplicación, para aprender, y se queda solamente en el dispositivo de nuestro salón. Nunca se envía a Active Alphabet, nunca se comparte ni se publica, y la aplicación no escanea ni reconoce caras.`,
+    photo:n=>`La aplicación puede poner la cara de ${n} en los personajes, para que ${n} vea su propia cara en las animaciones. La foto se usa solamente dentro de la aplicación, para aprender, y se queda solamente en el dispositivo de nuestro salón. Nunca se envía a Active Alphabet, nunca se comparte ni se publica, y la aplicación no escanea ni reconoce caras. <b>Las imágenes de su niño o niña se mantienen aisladas y fuera del alcance de los modelos de inteligencia artificial.</b>`,
     moves:"Las fotos nunca se pasan con su niño o niña. Si cambia a otro salón, el nuevo maestro o maestra les pedirá permiso otra vez.",
     ask:"Por favor, marquen una opción y devuelvan esta carta.",
     c2:n=>`Sí, pueden usar la foto de ${n} en la aplicación.`,c3:n=>`No, por favor no usen la foto de ${n}.`,
@@ -4486,7 +4486,7 @@ const PT={
     h1:n=>`关于${n}的信息`,
     info:n=>[`应用程序保存${n}的名字、姓氏首字母和字母测评结果。`,"名字经过加密处理，只有我们班级能够读取。Active Alphabet无法读取。","这些信息绝不会被出售或用于广告。"],
     h2:"关于照片的许可",
-    photo:n=>`应用程序可以把${n}的脸放在角色上，让${n}在动画中看到自己的脸。照片只在应用程序内用于学习，只保存在我们班级的设备上。照片绝不会发送给Active Alphabet，绝不会被分享或发布，应用程序也不会扫描或识别人脸。`,
+    photo:n=>`应用程序可以把${n}的脸放在角色上，让${n}在动画中看到自己的脸。照片只在应用程序内用于学习，只保存在我们班级的设备上。照片绝不会发送给Active Alphabet，绝不会被分享或发布，应用程序也不会扫描或识别人脸。<b>您孩子的照片会被单独保存，任何人工智能模型都无法访问。</b>`,
     moves:"照片不会随孩子转到其他班级。如果您的孩子转到另一个班级，新老师会再次征求您的许可。",
     ask:"请勾选一项，并将此信交回。",
     c2:n=>`是，您可以在应用程序中使用${n}的照片。`,c3:n=>`否，请不要使用${n}的照片。`,
